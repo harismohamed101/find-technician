@@ -1,0 +1,41 @@
+{
+  "name": "find-technician",
+  "version": "1.0.0",
+  "description": "AI-powered technician discovery and smart matching platform for textile manufacturing industries, connecting knitting and rotary printing companies with qualified technicians to minimize machine downtime and production loss.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harismohamed101/find-technician.git"
+  },
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/harismohamed101/find-technician/issues"
+  },
+  "homepage": "https://github.com/harismohamed101/find-technician#readme",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.0",
+    "lucide-react": "1.88.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "postcss": "8.5.34",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  }
+}
